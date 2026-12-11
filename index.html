@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mauricio Rosa | Cartão Digital</title>
+<meta name="description" content="Cartão digital de Mauricio Rosa, GFI hub. WhatsApp, loja, cadastro gratuito e planos.">
+<meta property="og:title" content="Mauricio Rosa | Cartão Digital">
+<meta property="og:description" content="WhatsApp, loja GFI, cadastro gratuito e planos USI.">
+<meta property="og:image" content="https://qincrivelmkt-droid.github.io/mauricio-gfi-hub/foto.jpg">
+<meta property="og:url" content="https://qincrivelmkt-droid.github.io/mauricio-gfi-hub/">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, professional: a personal business card opened from an Instagram bio
+   IDEA a lit glass card in the GFI hub dark green, like the logo's concentric rings
+   PICTURE the photo in a round seal with "DDI • Distribuidor Direto Independente" running around it
+   COLOUR deep green ground, mint accent #3fe0a0, white text; same at night (one fixed palette)
+   TYPE Manrope 800 for the name, Manrope 500/700 for the rest
+   LAYOUT one centred phone-width card: header (logo + name), seal, divider, three glowing tiles */
+:root{color-scheme:dark;--g0:#010f0c;--g1:#06382c;--g2:#032c22;--mint:#4ff0bf;--mint2:#a6f8de;--ink:#f7fffc;--mute:#a9c7bd}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(circle at 50% -12%,#11614d 0%,#06382c 26%,#021e17 60%,#010f0c 100%) fixed;color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip;padding:clamp(16px,4vw,40px) 16px 40px}
+.card{max-width:420px;margin:0 auto;border-radius:28px;padding:26px 20px 26px;background:radial-gradient(circle at 84% 2%,rgba(64,242,190,.12),transparent 23%),radial-gradient(circle at 8% 20%,rgba(29,198,148,.08),transparent 28%),linear-gradient(180deg,#032c22 0%,#021c16 100%);border:1px solid rgba(57,225,179,.42);box-shadow:0 30px 85px rgba(0,0,0,.56),0 0 0 1px rgba(255,255,255,.024) inset;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:-40% -30% auto;height:420px;background:repeating-radial-gradient(circle at 50% 100%,transparent 0 46px,rgba(63,224,160,.07) 47px 48px);pointer-events:none}
+h1{position:relative;text-align:center;font:800 21px/1.2 Manrope,sans-serif;margin:0 0 22px;letter-spacing:-.01em}
+h1 span,.name b{color:var(--mint)}
+.head{position:relative;display:flex;align-items:center;gap:18px;margin-bottom:22px}
+.logo{flex:none;width:96px;height:96px;border-radius:50%;overflow:hidden;border:2px solid rgba(63,224,160,.55);box-shadow:0 0 22px rgba(63,224,160,.35);background:#06180f}
+.logo img{width:100%;height:100%;object-fit:cover;display:block}
+.name{font:800 clamp(24px,7vw,30px)/1.1 Manrope,sans-serif;letter-spacing:-.02em;margin:0}
+.name b{display:block;font-weight:800;text-shadow:0 0 18px rgba(63,224,160,.45)}
+.role{margin:8px 0 0;font-weight:700;font-size:15px;white-space:nowrap}
+.seal{position:relative;width:min(78%,280px);aspect-ratio:1;margin:0 auto 18px}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.seal .ring{fill:#04150d;stroke:var(--mint);stroke-width:2.5;filter:drop-shadow(0 0 10px rgba(63,224,160,.6))}
+.seal text{fill:#e6f7ef;font:800 10.4px Manrope,sans-serif;letter-spacing:.32em}
+.seal .ph{position:absolute;inset:19%;border-radius:50%;overflow:hidden;border:2px solid rgba(63,224,160,.6);box-shadow:0 0 0 6px #04150d,0 0 24px rgba(63,224,160,.35)}
+.seal .ph img{width:100%;height:100%;object-fit:cover;display:block}
+@media(prefers-reduced-motion:no-preference){.seal svg .spin{animation:spin 40s linear infinite;transform-origin:100px 100px}@keyframes spin{to{transform:rotate(360deg)}}}
+.div{display:flex;align-items:center;gap:12px;color:var(--mute);font-size:14px;margin:6px 0 16px}
+.div::before,.div::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(63,224,160,.5),transparent)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;position:relative}
+.tiles .ic{aspect-ratio:1.55}
+.tiles .ic svg{width:34%;height:auto;aspect-ratio:1}
+.of{--c:#b164f6}
+.us{--c:#bfff00}
+.st{--c:#43d7f4}
+.ig{--c:#e1306c}
+.tiles .ln{grid-column:1/-1;flex-direction:row;justify-content:center;gap:12px}
+.tiles .ln .ic{width:64px;aspect-ratio:1;border-radius:16px}
+.tiles .ln .ic::after{display:none}
+.tiles .ln .ic svg{width:50%}
+.badge{position:absolute;top:8px;right:8px;background:#b164f6;color:#fff;font:800 12px/1 Manrope,sans-serif;padding:5px 8px;border-radius:99px;box-shadow:0 0 12px rgba(177,100,246,.7)}
+.tile{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font:700 13.5px/1.2 Manrope,sans-serif;text-align:center;background:none;border:0;padding:0;cursor:pointer}
+.ic{width:100%;aspect-ratio:1;border-radius:20px;display:grid;place-items:center;background:radial-gradient(circle at 28% 18%,color-mix(in srgb,var(--c) 17%,transparent),transparent 36%),linear-gradient(145deg,rgba(10,61,47,.72),rgba(1,22,17,.98));border:1.5px solid color-mix(in srgb,var(--c) 85%,white);box-shadow:0 8px 0 #010c09,0 15px 23px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.07),0 0 17px color-mix(in srgb,var(--c) 42%,transparent);margin-bottom:8px;transition:transform .15s,box-shadow .15s;position:relative;overflow:hidden}
+.ic::after{content:"";position:absolute;left:12%;right:12%;bottom:16%;height:2px;border-radius:2px;background:var(--c);opacity:.7;box-shadow:0 0 10px var(--c)}
+.ic svg{width:46%;height:46%;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--c) 70%,transparent))}
+.tile:hover .ic,.tile:focus-visible .ic{transform:translateY(-2px);box-shadow:0 8px 0 #010c09,0 15px 23px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.07),0 0 28px color-mix(in srgb,var(--c) 60%,transparent)}
+.tile:focus-visible{outline:none}
+.tile:focus-visible .ic{outline:3px solid var(--mint2);outline-offset:3px}
+.wa{--c:#25d366}.cp{--c:#83de62}.ln{--c:#4ff0bf}
+.big{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 0 0;min-height:54px;border-radius:999px;background:linear-gradient(180deg,#2fe27f,#17a85b);color:#03140d;font:800 17px Manrope,sans-serif;text-decoration:none;box-shadow:0 10px 26px -8px rgba(37,211,102,.7)}
+.big svg{width:24px;height:24px}
+.phone{text-align:center;margin:10px 0 0;color:var(--mute);font-size:15px;white-space:nowrap}
+.msg{min-height:1.4em;text-align:center;font-size:14px;color:var(--mint2);margin:12px 0 0}
+@media(max-width:360px){.head{gap:12px}.logo{width:78px;height:78px}.tile{font-size:12.5px}}
+</style>
+</head>
+<body>
+<main class="card">
+ <h1>Cartão de Visita <span>Digital</span></h1>
+ <section class="head" aria-label="Apresentação">
+  <div class="logo"><img src="logo.jpg" alt="GFI hub"></div>
+  <div><p class="name"><b>Mauricio</b>Rosa</p><p class="role">DDI | Executivo</p></div>
+ </section>
+
+ <div class="seal">
+  <svg viewBox="0 0 200 200" aria-hidden="true">
+   <defs><path id="circ" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs>
+   <circle class="ring" cx="100" cy="100" r="96"/>
+   <circle cx="100" cy="100" r="70" fill="none" stroke="rgba(63,224,160,.35)" stroke-width="1"/>
+   <g class="spin"><text><textPath href="#circ" startOffset="0" textLength="508" lengthAdjust="spacing">DDI • DISTRIBUIDOR DIRETO INDEPENDENTE •</textPath></text></g>
+  </svg>
+  <div class="ph"><img src="foto.jpg" alt="Foto de Mauricio Rosa"></div>
+ </div>
+
+ <div class="div">Toque nos ícones</div>
+ <nav class="tiles" aria-label="Contatos de Mauricio Rosa">
+  <a class="tile wa" href="https://wa.me/5548984036444?text=Ol%C3%A1%20Mauricio!%20Quero%20mais%20informa%C3%A7%C3%B5es%20da%20GFI." target="_blank" rel="noopener">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg></span>WhatsApp</a>
+  <a class="tile cp" href="https://store.portalgfi.com/#/?sponsorAccountNo=0550000145244" target="_blank" rel="noopener">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></span>Loja GFI</a>
+  <a class="tile of" href="https://app.portalgfi.com/auth/register?sponsorAccountNo=0550000145244" target="_blank" rel="noopener">
+   <span class="ic"><span class="badge">20% OFF</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="4"/><path d="M3 21c0-3.9 3.1-7 7-7 1.4 0 2.7.4 3.8 1.1M19 15v6M16 18h6"/></svg></span>Cadastro Gratuito</a>
+  <a class="tile us" href="https://usitelecom.com.br/?sponsorAccountNo=0550000145244#planos" target="_blank" rel="noopener">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/><path d="M10 9.5a3 3 0 0 1 4 0M8.5 7.5a5.5 5.5 0 0 1 7 0"/></svg></span>Planos USI</a>
+  <a class="tile st" href="https://gfihub.com.br/" target="_blank" rel="noopener">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.8 6 3.8 9.5s-1.2 6.9-3.8 9.5c-2.6-2.6-3.8-6-3.8-9.5s1.2-6.9 3.8-9.5z"/></svg></span>Site GFI</a>
+  <a class="tile ig" href="https://www.instagram.com/mauriciorosashop/" target="_blank" rel="noopener">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="#fff"/></svg></span>Instagram</a>
+  <button class="tile ln" type="button" id="cpLink">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></span>Compartilhar cartão</button>
+ </nav>
+
+ <p class="phone" style="margin-top:18px">+55 (48) 98403-6444</p>
+ <p class="msg" id="msg" role="status"></p>
+</main>
+<script>
+{
+const CARD_URL="https://qincrivelmkt-droid.github.io/mauricio-gfi-hub/";
+const msg=document.getElementById("msg");
+const say=t=>{msg.textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>msg.textContent="",3500)};
+const copy=async(t,ok)=>{try{await navigator.clipboard.writeText(t);say(ok)}catch(e){say(t)}};
+document.getElementById("cpLink").addEventListener("click",()=>copy(CARD_URL,"Link do cartão copiado! Cole no WhatsApp ou no Instagram."));
+}
+</script>
+</body>
+</html>
